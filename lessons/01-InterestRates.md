@@ -171,19 +171,19 @@ $$
 Company A (n = 365):
 
 $$
-r_{eff} = \left(1+\frac{0.234}{365}\right)^{365} - 1 = 0.2635 = 26.35%
+r_{eff} = \left(1+\frac{0.234}{365}\right)^{365} - 1 = 0.2635 = 26.35
 $$
 
 Company B (n = 12):
 
 $$
-r_{eff} = \left(1+\frac{0.235}{12}\right)^{12} - 1 = 0.2620 = 26.20%
+r_{eff} = \left(1+\frac{0.235}{12}\right)^{12} - 1 = 0.2620 = 26.20
 $$
 
 Company C (n = 1):
 
 $$
-r_{eff} = 1 + 0.242 - 1 = 0.242 = 24.2%
+r_{eff} = 1 + 0.242 - 1 = 0.242 = 24.2
 $$
 
 Company C has the lowest effective rate, so it is the best deal for a borrower, even though its nominal rate is the highest.
