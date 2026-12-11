@@ -4,8 +4,6 @@
 
 ## Summary
 
-## Summary
-
 This lesson is about inflation, present value and rates of return. The main idea is that money today is worth more than the same money later, so to compare cash flows I convert everything into its value today.
 
 ### Inflation
@@ -147,6 +145,55 @@ $$
 With two payments this becomes a quadratic in $(1+r)$. For example, shares bought for £1000, paying dividends of £10 and £20 and sold two years later for £1050, have an IRR of 3.94%. If the dividends are taxed at 10% and the profit on the share price at 18%, the IRR falls to about 3.4%. With more payments, the rate has to be found numerically, for example with Excel.
 
 ## My example
+
+## My example
+
+**Situation:** I want to take a career break in 5 years' time. I plan to save the same amount every month for 5 years, starting today, and then withdraw £500 at the end of each month for the following 10 years. The bank pays a nominal rate of 4.8% compounded monthly. How much do I need to save each month?
+
+**Step 1: Monthly rate and discount factor.** The monthly rate is 4.8% divided by 12, which is 0.4% or 0.004. The monthly discount factor is
+
+$$
+\beta = \frac{1}{1.004} = 0.996016
+$$
+
+**Step 2: Present value of my deposits.** I deposit $\alpha$ every month for 60 months, with the first deposit today. Each deposit is discounted back to today, which gives a geometric series:
+
+$$
+PV(\text{deposits}) = \alpha + \alpha\beta + \alpha\beta^2 + \dots + \alpha\beta^{59} = \alpha\,\frac{1-\beta^{60}}{1-\beta}
+$$
+
+**Step 3: Present value of my withdrawals.** The first withdrawal is 60 months from now, and there are 120 of them, so the first is discounted by $\beta^{60}$:
+
+$$
+PV(\text{withdrawals}) = 500\beta^{60} + 500\beta^{61} + \dots + 500\beta^{179} = 500\,\beta^{60}\,\frac{1-\beta^{120}}{1-\beta}
+$$
+
+**Step 4: Assets must equal liabilities.** What I save must be worth the same today as what I will withdraw, so I set the two present values equal:
+
+$$
+\alpha\,\frac{1-\beta^{60}}{1-\beta} = 500\,\beta^{60}\,\frac{1-\beta^{120}}{1-\beta}
+$$
+
+The factor $1-\beta$ cancels, so
+
+$$
+\alpha = 500\,\beta^{60}\,\frac{1-\beta^{120}}{1-\beta^{60}}
+$$
+
+**Step 5: Numbers.** Using $\beta^{60} = 0.787005$ and $\beta^{120} = 0.619376$:
+
+$$
+\alpha = 500 \times 0.787005 \times \frac{1-0.619376}{1-0.787005} = 500 \times 0.787005 \times \frac{0.380624}{0.212995} \approx 703.19
+$$
+
+**Answer:** I need to save about £703.19 every month.
+
+**Checks.**
+
+- The withdrawals have a present value of about £37,593.87. My deposits give $703.19 \times 53.4619 = 37{,}593.9$, which matches.
+- I pay in $703.19 \times 60 = £42{,}191.40$ and take out $500 \times 120 = £60{,}000$, so the interest earns me about £17,808.
+- At the start of my break I need a pot of $500 \times \frac{1-\beta^{120}}{1-\beta} = £47{,}768.30$ to fund all 120 withdrawals.
+- The monthly rate of 0.4% is the rate at which the present value of my deposits minus the present value of my withdrawals is zero, so it is the IRR of the whole stream of deposits and withdrawals.
 
 ## Solved exercises
 
