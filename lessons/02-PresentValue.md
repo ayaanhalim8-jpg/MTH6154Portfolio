@@ -144,7 +144,6 @@ $$
 
 With two payments this becomes a quadratic in $(1+r)$. For example, shares bought for £1000, paying dividends of £10 and £20 and sold two years later for £1050, have an IRR of 3.94%. If the dividends are taxed at 10% and the profit on the share price at 18%, the IRR falls to about 3.4%. With more payments, the rate has to be found numerically, for example with Excel.
 
-## My example
 
 ## My example
 
@@ -197,7 +196,93 @@ $$
 
 ## Solved exercises
 
-### Exercise 2.x
+### Exercise 2 (Problem Set 1): when is the real rate approximation accurate?
+
+**Question:** Inflation is 2%. For which interest rates $r$ is the approximation $r_{real} \approx r - i$ good to the second digit in percentage terms, that is $|r_{real} - (r - i)| < 0.0001$?
+
+**Solution:** The exact real rate comes from $1 + r_{real} = \frac{1+r}{1+i}$, so
+
+$$
+r_{real} = \frac{1+r}{1+i} - 1 = \frac{r-i}{1+i}
+$$
+
+The error of the approximation is
+
+$$
+r_{real} - (r-i) = \frac{r-i}{1+i} - (r-i) = (r-i)\left(\frac{1}{1+i} - 1\right) = -\frac{i\,(r-i)}{1+i}
+$$
+
+With $i = 0.02$ I need
+
+$$
+\frac{0.02\,|r - 0.02|}{1.02} < 0.0001
+$$
+
+$$
+|r - 0.02| < \frac{0.0001 \times 1.02}{0.02} = 0.0051
+$$
+
+So $0.0149 < r < 0.0251$.
+
+**Answer:** The approximation is good to the second digit when the interest rate is between 1.49% and 2.51%. The closer $r$ is to the inflation rate, the better it works, and when $r = i$ the error is zero.
+
+### Exercise 5 (Problem Set 1): return, IRR and tax
+
+**Question:** An asset costs £1000 and pays £1200 in two years' time (the £1000 is not returned). Find (i) the return, (ii) the profit, (iii) the rate of return, (iv) the annualised rate of return, (v) the IRR, and (vi) the IRR if the payment is taxed at 5%. If the prevailing interest rate is 7%, is it a good investment (b)(i) with no tax and (b)(ii) with the 5% tax?
+
+**Solution:**
+
+**(i) Return.** The return is the money I get back, so it is £1200.
+
+**(ii) Profit.** Profit is the return minus what I invested:
+
+$$
+P_{final} - P = 1200 - 1000 = 200
+$$
+
+So the profit is £200.
+
+**(iii) Rate of return.**
+
+$$
+R = \frac{P_{final} - P}{P} = \frac{200}{1000} = 0.2
+$$
+
+So the rate of return is 20%.
+
+**(iv) Annualised rate of return.** Dividing by the 2 years:
+
+$$
+r = \frac{R}{t} = \frac{0.2}{2} = 0.1
+$$
+
+So the annualised rate of return is 10% a year. This is the simple version, which ignores compounding.
+
+**(v) IRR.** The IRR is the rate that makes the present value of the money received equal to the money invested:
+
+$$
+1000 = \frac{1200}{(1+r)^2} \quad\Rightarrow\quad (1+r)^2 = 1.2 \quad\Rightarrow\quad r = \sqrt{1.2} - 1 = 0.095445
+$$
+
+So the IRR is 9.54%. It is lower than the simple 10% because it takes compounding into account.
+
+**(vi) IRR after 5% tax.** The tax takes 5% of the £1200 payment, so I keep $1200 \times 0.95 = 1140$:
+
+$$
+1000 = \frac{1140}{(1+r)^2} \quad\Rightarrow\quad r = \sqrt{1.14} - 1 = 0.0677
+$$
+
+So the IRR after tax is 6.77%.
+
+**(b)(i) Compared with a 7% bank rate, no tax.** In the bank, £1000 grows to
+
+$$
+1000 \times 1.07^2 = 1144.90
+$$
+
+The investment pays £1200, which is more, and its IRR of 9.54% is above 7%. It is a good investment. In present value terms, $\frac{1200}{1.07^2} = 1048.12$, which is £48.12 more than the £1000 it costs.
+
+**(b)(ii) With 5% tax.** After tax the investment pays £1140, which is less than the £1144.90 from the bank. Its IRR of 6.77% is below 7%. It is not a good investment. In present value terms, $\frac{1140}{1.07^2} = 995.72$, which is £4.28 less than the £1000 it costs.
 
 ## Spreadsheet
 
