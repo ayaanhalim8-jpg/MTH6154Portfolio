@@ -286,7 +286,7 @@ The investment pays £1200, which is more, and its IRR of 9.54% is above 7%. It 
 
 ## Spreadsheet
 
-spreadsheets/02-PresentValue.xlsx
+[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx)
 
 **What it does:** It solves my savings and withdrawal example using present values, so the deposits are worth the same today as the withdrawals. It also finds the NPV and IRR of a project, the present value of a perpetuity, and the return and inflation-adjusted rate of an investment. Each answer is checked against Excel's own function.
 
