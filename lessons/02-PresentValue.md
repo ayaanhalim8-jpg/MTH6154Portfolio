@@ -286,4 +286,11 @@ The investment pays £1200, which is more, and its IRR of 9.54% is above 7%. It 
 
 ## Spreadsheet
 
-[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx)
+spreadsheets/02-PresentValue.xlsx
+
+**What it does:** It solves my savings and withdrawal example using present values, so the deposits are worth the same today as the withdrawals. It also finds the NPV and IRR of a project, the present value of a perpetuity, and the return and inflation-adjusted rate of an investment. Each answer is checked against Excel's own function.
+
+**Cells to change:** The yellow cells on each sheet. On Savings_Plan these are the nominal rate, years saving, years withdrawing and the monthly withdrawal. On NPV_IRR they are the discount rate, the trial rate and the cash flows. On Perpetuity they are the payment and rate. On Returns_Inflation they are the amount invested, final value, years held, nominal rate, inflation and compounding periods.
+
+**What to look at:** The required deposit changes as the rate or the withdrawal period changes, and the balance always ends at zero. The NPV chart crosses zero at the IRR, and Goal Seek finds the same rate. The first N payments of the perpetuity get closer to payment divided by rate as N grows. The compound annualised return is lower than the simple one, and the real rate is only approximately r minus inflation.
+
