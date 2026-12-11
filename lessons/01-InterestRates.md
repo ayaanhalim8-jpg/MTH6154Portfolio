@@ -162,32 +162,37 @@ Interest is only added every 6 months, so the balance first passes £1,000 at th
 
 **Question:** Company A charges a 23.4% nominal rate compounded daily, company B charges 23.5% compounded monthly, and company C charges 24.2% compounded annually. Which company offers the best deal?
 
-**Solution:** The nominal rates can't be compared directly, because the compounding is different. So I compare the effective annual rates, using
+**Solution:** The nominal rates can't be compared directly, because the compounding is different. So I compare the effective annual rates, using the formula
 
 $$
 r_{eff} = \left(1+\frac{r}{n}\right)^n - 1
 $$
 
-Company A (n = 365):
+**Company A** (n = 365):
 
 $$
-r_{eff} = \left(1+\frac{0.234}{365}\right)^{365} - 1 = 0.2635 = 26.35
+r_{eff} = \left(1+\frac{0.234}{365}\right)^{365} - 1 = 0.2635
 $$
 
-Company B (n = 12):
+So company A's effective rate is 26.35%.
+
+**Company B** (n = 12):
 
 $$
-r_{eff} = \left(1+\frac{0.235}{12}\right)^{12} - 1 = 0.2620 = 26.20
+r_{eff} = \left(1+\frac{0.235}{12}\right)^{12} - 1 = 0.2620
 $$
 
-Company C (n = 1):
+So company B's effective rate is 26.20%.
+
+**Company C** (n = 1):
 
 $$
-r_{eff} = 1 + 0.242 - 1 = 0.242 = 24.2
+r_{eff} = (1 + 0.242) - 1 = 0.242
 $$
 
-Company C has the lowest effective rate, so it is the best deal for a borrower, even though its nominal rate is the highest.
+So company C's effective rate is 24.2%.
 
+**Conclusion:** Company C has the lowest effective rate, so it is the best deal for a borrower, even though its nominal rate is the highest.
 
 
 ## Spreadsheet
