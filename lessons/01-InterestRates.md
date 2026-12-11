@@ -4,14 +4,29 @@
 
 ## Summary
 
-In your own words, the main ideas of the lesson. Short sentences are fine.
+Interest rates measure how quickly money grows or how much it costs to borrow money.
 
-Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
-as $A = P(1+i)^n$, and a displayed formula uses double dollars:
+If money is invested at an interest rate r for one year, an initial amount P grows to:
 
-$$
-\left(1+\frac{i^{(m)}}{m}\right)^m = 1+i
-$$
+P(1+r)
+Interest can be compounded more than once per year. If interest is compounded m times per year, the accumulated value after t years is:
+
+P\left(1+\frac{r}{m}\right)^{mt}
+The effective interest rate measures the true annual growth rate after allowing for compounding.
+
+As the number of compounding periods becomes very large, the formula approaches continuous compounding:
+
+Pe^{rt}
+
+The module then introduced variable interest rates, where the rate changes over time and is written as r(t).
+
+The average interest rate over a period is called the yield curve.
+
+Finally, inflation reduces purchasing power. To account for inflation we calculate the inflation-adjusted rate:
+
+r_{adj}=\frac{r_{eff}-r_{inf}}{1+r_{inf}}
+
+This gives the real growth in purchasing power rather than just the growth in money.
 
 ## My example
 
