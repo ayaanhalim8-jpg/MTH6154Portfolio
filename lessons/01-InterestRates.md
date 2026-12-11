@@ -38,6 +38,7 @@ $$
 
 This gives the real growth in purchasing power rather than just the growth in money.
 
+
 ## My example
 
 **Situation:** I have £2,500 to save for 4 years. Bank X offers 4.8% nominal, compounded monthly. Bank Y offers 4.9% nominal, compounded annually. Which gives me more money?
@@ -77,6 +78,7 @@ Bank X: $(1.004)^{12} - 1 = 0.04907$, so 4.907%.
 Bank Y: $1.049 - 1 = 0.049$, so 4.9%.
 
 **Conclusion:** Bank X is slightly better. Its nominal rate is lower, but monthly compounding makes its effective rate higher (4.907% vs 4.9%), which gives about 80p more over 4 years.
+
 
 ## Solved exercises
 
@@ -190,5 +192,10 @@ Company C has the lowest effective rate, so it is the best deal for a borrower, 
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx)
+
+**What it does:** It shows how money grows under simple, annual compound and continuous interest, with a chart. It also compares the effective annual rate for different compounding frequencies and checks my formula against Excel's EFFECT function.
+
+**Cells to change:** The four yellow cells on the Model sheet: starting amount, nominal rate, number of years and inflation rate.
+
+**What to look at:** Simple interest grows in a straight line, while compound and continuous curve upwards. The effective rate rises with compounding frequency but levels off at the continuous rate. The real rate is lower than the nominal rate because of inflation.
