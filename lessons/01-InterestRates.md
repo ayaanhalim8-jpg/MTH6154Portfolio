@@ -40,8 +40,43 @@ This gives the real growth in purchasing power rather than just the growth in mo
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+**Situation:** I have £2,500 to save for 4 years. Bank X offers 4.8% nominal, compounded monthly. Bank Y offers 4.9% nominal, compounded annually. Which gives me more money?
+
+**Step 1: Balance with Bank X.**
+
+Interest is compounded m = 12 times a year, so I use the compound interest formula.
+
+$$
+2500\left(1+\frac{0.048}{12}\right)^{12 \times 4} = 2500(1.004)^{48}
+$$
+
+$$
+= £3{,}028.01
+$$
+
+**Step 2: Balance with Bank Y.**
+
+Compounded once a year (m = 1).
+
+$$
+2500(1+0.049)^{4}
+$$
+
+$$
+= £3{,}027.21
+$$
+
+**Step 3: Effective rates.**
+
+$$
+r_{eff} = \left(1+\frac{r}{m}\right)^m - 1
+$$
+
+Bank X: $(1.004)^{12} - 1 = 0.04907$, so 4.907%.
+
+Bank Y: $1.049 - 1 = 0.049$, so 4.9%.
+
+**Conclusion:** Bank X is slightly better. Its nominal rate is lower, but monthly compounding makes its effective rate higher (4.907% vs 4.9%), which gives about 80p more over 4 years.
 
 ## Solved exercises
 
