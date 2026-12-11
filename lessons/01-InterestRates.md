@@ -80,9 +80,113 @@ Bank Y: $1.049 - 1 = 0.049$, so 4.9%.
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 1: £700 at 3% nominal
 
-Question, then your solution.
+**Question:** £700 is put in a bank account at a 3% nominal rate. (a) Find the balance after 3 years if the interest is compounded annually, monthly, semi-annually and continuously. (b) Find the effective rate in each case. (c) With inflation at 2%, find the inflation-adjusted rate in each case. (d) With semi-annual compounding, how long until the balance reaches £1,000?
+
+**(a) Balance after 3 years**
+
+Annually (n = 1):
+
+$$
+700(1.03)^3 = £764.91
+$$
+
+Monthly (n = 12):
+
+$$
+700\left(1+\frac{0.03}{12}\right)^{36} = £765.84
+$$
+
+Semi-annually (n = 2):
+
+$$
+700\left(1+\frac{0.03}{2}\right)^{6} = £765.41
+$$
+
+Continuously:
+
+$$
+700e^{0.03 \times 3} = £765.92
+$$
+
+**(b) Effective rates**
+
+The effective rate is the growth over *one year*, so t = 1 and the exponent is n:
+
+$$
+r_{eff} = \left(1+\frac{r}{n}\right)^n - 1
+$$
+
+- Annually: $1.03 - 1 = 3\%$
+- Monthly: $\left(1+\frac{0.03}{12}\right)^{12} - 1 = 3.042\%$
+- Semi-annually: $\left(1+\frac{0.03}{2}\right)^{2} - 1 = 3.0225\%$
+- Continuously: $e^{0.03} - 1 = 3.045\%$
+
+More frequent compounding gives a higher effective rate.
+
+**(c) Inflation-adjusted rates**
+
+$$
+r_{adj} = \frac{r_{eff} - r_{inf}}{1 + r_{inf}}
+$$
+
+- Annually: $\frac{0.03 - 0.02}{1.02} = 0.980\%$
+- Monthly: $\frac{0.03042 - 0.02}{1.02} = 1.021\%$
+- Semi-annually: $\frac{0.030225 - 0.02}{1.02} = 1.002\%$
+- Continuously: $\frac{0.03045 - 0.02}{1.02} = 1.025\%$
+
+**(d) Time to reach £1,000**
+
+$$
+700\left(1+\frac{0.03}{2}\right)^{2t} = 1000
+$$
+
+$$
+(1.015)^{2t} = \frac{10}{7}
+$$
+
+$$
+2t\ln(1.015) = \ln\left(\frac{10}{7}\right)
+$$
+
+$$
+t = \frac{\ln(10/7)}{2\ln(1.015)} = 11.978 \text{ years}
+$$
+
+Interest is only added every 6 months, so the balance first passes £1,000 at the end of year 12.
+
+### Exercise 6: comparing credit cards
+
+**Question:** Company A charges a 23.4% nominal rate compounded daily, company B charges 23.5% compounded monthly, and company C charges 24.2% compounded annually. Which company offers the best deal?
+
+**Solution:** The nominal rates can't be compared directly, because the compounding is different. So I compare the effective annual rates, using
+
+$$
+r_{eff} = \left(1+\frac{r}{n}\right)^n - 1
+$$
+
+Company A (n = 365):
+
+$$
+r_{eff} = \left(1+\frac{0.234}{365}\right)^{365} - 1 = 0.2635 = 26.35\%
+$$
+
+Company B (n = 12):
+
+$$
+r_{eff} = \left(1+\frac{0.235}{12}\right)^{12} - 1 = 0.2620 = 26.20\%
+$$
+
+Company C (n = 1):
+
+$$
+r_{eff} = 1 + 0.242 - 1 = 0.242 = 24.2\%
+$$
+
+Company C has the lowest effective rate, so it is the best deal for a borrower, even though its nominal rate is the highest.
+
+
 
 ## Spreadsheet
 
