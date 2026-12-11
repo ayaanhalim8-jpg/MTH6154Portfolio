@@ -196,7 +196,7 @@ $$
 
 ## Solved exercises
 
-### Exercise 2 (Problem Set 1): when is the real rate approximation accurate?
+### Exercise 2: when is the real rate approximation accurate?
 
 **Question:** Inflation is 2%. For which interest rates $r$ is the approximation $r_{real} \approx r - i$ good to the second digit in percentage terms, that is $|r_{real} - (r - i)| < 0.0001$?
 
@@ -226,7 +226,7 @@ So $0.0149 < r < 0.0251$.
 
 **Answer:** The approximation is good to the second digit when the interest rate is between 1.49% and 2.51%. The closer $r$ is to the inflation rate, the better it works, and when $r = i$ the error is zero.
 
-### Exercise 5 (Problem Set 1): return, IRR and tax
+### Exercise 5: return, IRR and tax
 
 **Question:** An asset costs £1000 and pays £1200 in two years' time (the £1000 is not returned). Find (i) the return, (ii) the profit, (iii) the rate of return, (iv) the annualised rate of return, (v) the IRR, and (vi) the IRR if the payment is taxed at 5%. If the prevailing interest rate is 7%, is it a good investment (b)(i) with no tax and (b)(ii) with the 5% tax?
 
