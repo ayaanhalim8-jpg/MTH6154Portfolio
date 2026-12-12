@@ -274,3 +274,11 @@ $$
 ## Spreadsheet
 
 [04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx)
+
+**What it does:** It is a bond pricer. It finds the price of a bond from its yield, and finds the yield from a market price using Goal Seek and an automatic solver. It also turns quoted interest rates into spot rates and forward rates, and prices a bond from them. The results are checked against Excel's PRICE, YIELD and RATE functions.
+
+**Cells to change:** The yellow cells. On Bond_Pricer these are the face value, coupon rate, coupons per year, years to maturity, redemption value, yield and settlement date. On Yield_Solver they are the market price, the trial yield for Goal Seek and the return available in the market. On Term_Structure they are the quoted rates for 1 to 5 years, the bond for spot-rate pricing and the forward rate dates.
+
+**What to look at:** The price is above the face value when the yield is below the coupon rate, and below it when the yield is above, and the Price_Yield chart shows a curve, not a straight line. Goal Seek, the automatic solver and Excel's YIELD all give the same yield. When the quoted rates rise with maturity, the spot rates rise and the forward rates rise faster.
+
+
