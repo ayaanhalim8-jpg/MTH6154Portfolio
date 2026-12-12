@@ -190,7 +190,127 @@ to get $x \approx 10{,}941$ and $y \approx 14{,}720$, so $P \approx 12{,}840$ an
 
 ## Solved exercises
 
-### Exercise 3.x
+### Exercise 3: pension fund (first-order and Redington immunisation)
+
+**Question:** A pension fund has liabilities of £20 million due in 10 years and £40 million due in 15 years. Its assets are £$P$ million of 25-year zero-coupon bonds (an asset that pays £$P$ million in 25 years) and £$Q$ million in the bank. The interest rate is 7% continuously compounded.
+
+(a) Find $P$ and $Q$ so that the fund is first-order immunised.
+(b) Decide whether Redington immunisation is also achieved.
+(c) Explain why first-order immunisation would be impossible with 5-year zero-coupon bonds instead.
+
+**(a) First-order immunisation**
+
+With continuous compounding the discount factor for one year is $\beta = e^{-0.07}$. First-order immunisation needs two conditions: equal present values and equal durations.
+
+*Step 1: liabilities.* Their present value is
+
+$$
+PV_L = 20\beta^{10} + 40\beta^{15} = 9.932 + 13.998 = 23.93 \text{ million}
+$$
+
+and their duration is the average payment time, weighted by present value:
+
+$$
+\tau_L = \frac{10 \times 20\beta^{10} + 15 \times 40\beta^{15}}{PV_L} = \frac{309.28}{23.93} = 12.92 \text{ years}
+$$
+
+*Step 2: assets.* The bank money $Q$ is paid back immediately, so its time is 0. The bond pays $P$ at time 25, so
+
+$$
+PV_A = Q + P\beta^{25}, \qquad \tau_A = \frac{0 \times Q + 25 P\beta^{25}}{PV_A}
+$$
+
+*Step 3: match durations.* Setting $\tau_A = \tau_L$ and $PV_A = PV_L$, the top of the duration formula must equal $\tau_L \times PV_L$:
+
+$$
+25 P\beta^{25} = \tau_L \times PV_L = 309.28
+$$
+
+$$
+P\beta^{25} = 12.37 \quad\Rightarrow\quad P = \frac{12.37}{\beta^{25}} = 71.19 \text{ million}
+$$
+
+*Step 4: match present values.*
+
+$$
+Q = PV_L - P\beta^{25} = 23.93 - 12.37 = 11.56 \text{ million}
+$$
+
+**Answer (a):** $P \approx$ £71.2 million of 25-year bonds and $Q \approx$ £11.6 million in the bank.
+
+**(b) Redington immunisation**
+
+The third condition is that the convexity of the assets is bigger than the convexity of the liabilities. For continuous compounding the convexity is $\frac{\sum t_i^2 C_i e^{-r t_i}}{\sum C_i e^{-r t_i}}$, so
+
+$$
+C_A = \frac{25^2 \, P\beta^{25}}{PV_A} = \frac{625 \times 12.37}{23.93} = 323.1
+$$
+
+$$
+C_L = \frac{10^2 \times 20\beta^{10} + 15^2 \times 40\beta^{15}}{PV_L} = \frac{993.2 + 3149.4}{23.93} = 173.1
+$$
+
+The ratio is
+
+$$
+\frac{C_A}{C_L} = 1.87 > 1
+$$
+
+**Answer (b):** All three conditions hold, so Redington immunisation is achieved. Small changes in the interest rate in either direction will not leave the fund worse off.
+
+**(c) Why 5-year bonds would not work**
+
+The bank deposit has duration 0 and a 5-year bond has duration 5, so the duration of the assets can be at most 5 years. The liabilities have duration at least 10 years, because the first payment is in year 10. The durations can never be matched, so first-order immunisation is impossible.
+
+### Exercise 6: when Redington immunisation fails
+
+**Question:** An investor has a liability of £20,000 to be paid in 3.5 years and another of £18,000 in 6 years. The interest rate is 10% compounded annually. Show that Redington immunisation cannot be achieved using 4-year and 7-year zero-coupon bonds.
+
+**Solution:** I build the portfolio that satisfies the first two conditions, then check the third. Let $\beta = \frac{1}{1.10}$, and let $P$ and $Q$ be the amounts paid by the 4-year and 7-year bonds.
+
+*Step 1: present value of the liabilities.*
+
+$$
+PV_L = 20000\beta^{3.5} + 18000\beta^{6} = 14{,}327 + 10{,}161 = 24{,}488
+$$
+
+*Step 2: match present values.* The assets are worth $P\beta^4 + Q\beta^7$, so
+
+$$
+P\beta^4 + Q\beta^7 = 24{,}488
+$$
+
+*Step 3: match durations.* The weighted times of the liabilities are
+
+$$
+3.5 \times 20000\beta^{3.5} + 6 \times 18000\beta^{6} = 111{,}108
+$$
+
+so for the assets
+
+$$
+4P\beta^4 + 7Q\beta^7 = 111{,}108
+$$
+
+(The effective duration is the duration divided by $1+r$ for yearly compounding, and $r$ is the same for both, so matching durations is the same as matching effective durations.)
+
+*Step 4: solve the two equations.* Substituting $x = P\beta^4$ and $y = Q\beta^7$ gives $x + y = 24{,}488$ and $4x + 7y = 111{,}108$. This gives $x = 20{,}102$ and $y = 4{,}386$, so
+
+$$
+P = \frac{x}{\beta^4} \approx 29{,}431, \qquad Q = \frac{y}{\beta^7} \approx 8{,}547
+$$
+
+*Step 5: check the convexity.* For yearly compounding, $V''(r) = \sum \frac{t_i (t_i+1) C_i}{(1+r)^{t_i+2}}$, so
+
+$$
+C_A = \frac{4 \times 5 \times P\beta^{6} + 7 \times 8 \times Q\beta^{9}}{PV_L} = \frac{332{,}259}{24{,}488} = 21.9
+$$
+
+$$
+C_L = \frac{3.5 \times 4.5 \times 20000\beta^{5.5} + 6 \times 7 \times 18000\beta^{8}}{PV_L} = \frac{539{,}168}{24{,}488} = 22.0
+$$
+
+**Answer:** The only portfolio of 4-year and 7-year bonds that matches present value and duration has $C_A = 21.9 < C_L = 22.0$. The third condition fails, so Redington immunisation is **not** achieved. The assets are slightly less convex than the liabilities, so for some changes in interest rates the fund could lose value.
 
 ## Spreadsheet
 
