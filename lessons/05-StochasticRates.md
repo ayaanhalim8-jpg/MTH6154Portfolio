@@ -98,7 +98,9 @@ where $\Phi$ is the standard normal cumulative distribution function (read from 
 
 ## My example
 
-I have £6,000 to put away for 4 years, and I am comparing four ways the interest could behave. In every part the rates are random, so I find the mean and the spread (standard deviation) of what the money grows to.
+## My example
+
+I have £6,000 to put away for 4 years, and I am comparing two ways the interest could behave. In both cases the rate is random, so I find the mean and the spread (standard deviation) of what the money grows to.
 
 ### Part 1: one random rate for all 4 years (Section 4.1)
 
@@ -148,48 +150,13 @@ $$E(P S_n) = P(1+\mu)^n = 6000(1.04)^4 = £7{,}019.15$$
 
 $$\mathrm{Var}(P S_n) = P^2\left[\big((1+\mu)^2 + \sigma^2\big)^n - (1+\mu)^{2n}\right]$$
 
-$$= 6000^2\left[(1.0816 + 0.0003)^4 - 1.04^8\right] = 36{,}000{,}000\,(1.370088 - 1.368569) \approx 54{,}685$$
+$$= 6000^2 \left[(1.0816 + 0.0003)^4 - 1.04^8\right] = 36{,}000{,}000 \times (1.370088 - 1.368569) \approx 54{,}685$$
 
 The standard deviation is $\sqrt{54{,}685} = £233.85$.
 
-**Comparing Parts 1 and 2.** The mean is about the same (£7,031 against £7,019). The spread is about half (£475 against £234). When the rate changes every year, good and bad years cancel out, whereas in Part 1 one bad draw affects all 4 years.
+### Conclusion
 
-### Part 3: adding £300 at the start of each year (Section 4.2.2)
-
-I now pay £300 into an account at the start of each year, with the same mean rate $\mu = 0.04$ each year. With $A_0 = 0$, the expected balance follows $E(A_n) = (E(A_{n-1}) + 300)(1.04)$.
-
-| Year $n$ | Calculation | $E(A_n)$ |
-|---|---|---|
-| 1 | $(0 + 300)(1.04)$ | £312.00 |
-| 2 | $(312 + 300)(1.04)$ | £636.48 |
-| 3 | $(636.48 + 300)(1.04)$ | £973.94 |
-| 4 | $(973.94 + 300)(1.04)$ | £1,324.90 |
-
-**Check with the closed form:**
-
-$$E(A_4) = 300(1.04)\,\frac{1.04^4 - 1}{0.04} = £1{,}324.90$$
-
-### Part 4: log-normal rates (Section 4.3)
-
-Finally I assume the yearly factors $1+R_i$ are independent and log-normal, where $\ln(1+R_i)$ has mean $\mu = 0.04$ and standard deviation $\sigma = 0.02$. I invest £6,000 for $n = 4$ years.
-
-**Step 1: find the distribution of $S_4$.** By Theorem 4.8 it is log-normal with parameters
-
-$$n\mu = 4(0.04) = 0.16 \qquad n\sigma^2 = 4(0.02)^2 = 0.0016$$
-
-so $\sqrt{n}\,\sigma = 2(0.02) = 0.04$.
-
-**Step 2: find the probability that the money ends above £7,200.** This means $S_4 > 7200/6000 = 1.2$.
-
-$$P(S_4 > 1.2) = 1 - \Phi\left(\frac{\ln 1.2 - 0.16}{0.04}\right) = 1 - \Phi\left(\frac{0.18232 - 0.16}{0.04}\right) = 1 - \Phi(0.56)$$
-
-From the normal table, $\Phi(0.56) = 0.7123$, so the probability is $1 - 0.7123 = 0.2877$, which is about 29%.
-
-**Step 3: find the lower and upper quartiles.** For $q = 0.25$ and $q = 0.75$ the table values are $\Phi^{-1}(q) = -0.67$ and $+0.67$. Solving $\Phi^{-1}(q) = \dfrac{\ln(u/6000) - 0.16}{0.04}$ for $u$ gives $u = 6000\exp(0.16 + 0.04\,\Phi^{-1}(q))$:
-
-$$u_{\text{lower}} = 6000\,e^{0.16 - 0.0268} = £6{,}854.87 \qquad u_{\text{upper}} = 6000\,e^{0.16 + 0.0268} = £7{,}232.32$$
-
-**Conclusion.** Half of the outcomes end between about £6,855 and £7,232, and there is roughly a 29% chance of finishing above £7,200.
+The mean is about the same in both cases (£7,031 against £7,019), but the spread is about half (£475 against £234). When the rate changes every year, good and bad years cancel out. In Part 1 a single bad draw affects all 4 years.
 
 ## Solved exercises
 
