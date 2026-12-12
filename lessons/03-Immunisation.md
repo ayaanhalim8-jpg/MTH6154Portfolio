@@ -141,10 +141,6 @@ This is positive for any small change $\epsilon$ in either direction if $C_A > C
 
 When all three hold, any small change in interest rates leaves me better off.
 
-### Immunisation in practice (continuous compounding)
-
-An investor has a liability of £20,000 to be paid in 4 years and £18,000 in 6 years, with $r = 8$% continuously compounded. I want to immunise using a 2-year and a 7-year zero-coupon bond, with amounts $P$ and $Q$ invested.
-
 **Step 1: present values equal.** The liabilities are worth
 
 $$
@@ -178,17 +174,6 @@ $$
 to get $x \approx 10{,}941$ and $y \approx 14{,}720$, so $P \approx 12{,}840$ and $Q \approx 25{,}769$.
 
 **Step 3: convexity.** $C_A = 29.81$ and $C_L = 24.68$, so $C_A > C_L$ and Redington immunisation is achieved.
-
-### Immunisation with yearly compounding
-
-When interest is compounded yearly, $V(r) = \sum C_i (1+r)^{-t_i}$, so
-
-$$
-V'(r) = -\sum \frac{t_i C_i}{(1+r)^{t_i+1}}, \qquad V''(r) = \sum \frac{t_i (t_i + 1) C_i}{(1+r)^{t_i+2}}
-$$
-
-For example, a fund must pay £50,000 at the end of year 6 and year 8, with $r = 7$%, and I use a 5-year bond $P$ and a 10-year bond $Q$. The liabilities are worth $V_L = 62{,}417.56$ and have duration $\tau_L = 6.932$. Matching present value and duration gives two simultaneous equations, which solve to $P = 53{,}709.12$ and $Q = 47{,}454.97$. The convexities are $C_A = 53.21$ and $C_L = 48.90$, so $C_A > C_L$ and the portfolio is Redington immunised.
-## My example
 
 ## Solved exercises
 
