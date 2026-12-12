@@ -98,8 +98,6 @@ where $\Phi$ is the standard normal cumulative distribution function (read from 
 
 ## My example
 
-## My example
-
 I have £6,000 to put away for 4 years, and I am comparing two ways the interest could behave. In both cases the rate is random, so I find the mean and the spread (standard deviation) of what the money grows to.
 
 ### Part 1: one random rate for all 4 years (Section 4.1)
