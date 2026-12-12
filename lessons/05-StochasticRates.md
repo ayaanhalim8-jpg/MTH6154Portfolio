@@ -85,8 +85,15 @@ $$P(S_n \le x) = \Phi\left(\frac{\ln x - n\mu}{\sqrt{n}\,\sigma}\right)$$
 where $\Phi$ is the standard normal cumulative distribution function (read from a table). Here $\mu$ and $\sigma$ describe $\ln(1+R_i)$, not $R_i$ itself.
 
 **How I use it.**
-- *Probability that the investment ends above a value $a$:* the deposit is $P S_n$, so I need $P(S_n > a/P) = 1 - \Phi\left(\dfrac{\ln(a/P) - n\mu}{\sqrt{n}\,\sigma}\right)$.
-- *Quartiles:* to find the value $u$ with $P(P S_n \le u) = q$, I solve $\Phi^{-1}(q) = \dfrac{\ln(u/P) - n\mu}{\sqrt{n}\,\sigma}$ for $u$. Using $q = 0.25$ and $q = 0.75$ gives the lower and upper quartile, and the middle 50% of outcomes lies between them.
+- *Probability that the investment ends above a value $a$:* the deposit is $P S_n$, so I need
+
+  $P(S_n > a/P) = 1 - \Phi\left(\dfrac{\ln(a/P) - n\mu}{\sqrt{n}\,\sigma}\right)$.
+
+- *Quartiles:* to find the value
+
+  $u$ with $P(P S_n \le u) = q$, I solve $\Phi^{-1}(q) = \dfrac{\ln(u/P) - n\mu}{\sqrt{n}\,\sigma}$ for $u$.
+
+  Using $q = 0.25$ and $q = 0.75$ gives the lower and upper quartile, and the middle 50% of outcomes lies between them.
 
 ## My example
 
