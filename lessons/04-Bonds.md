@@ -101,6 +101,62 @@ When there are several forward rates, I draw a timeline and make the growth over
 
 ## My example
 
+**Situation:** A bank offers me a 3-year bond with face value £5,000 and a 4% annual coupon for £5,020. The market spot rates are 3.0% for 1 year and 3.4% for 2 years. For 3 years, the bank quotes a deposit rate of 3.9% (simple, for the whole 3 years). Is the bond a good price? What is its yield, and what do the spot rates say about future interest rates?
+
+**Step 1: spot rate for 3 years.** A 3-year deposit at 3.9% grows by a factor $1 + 0.039 \times 3 = 1.117$. Converting this to an effective annual rate:
+
+$$
+(1 + S_3)^3 = 1.117 \quad\Rightarrow\quad S_3 = 1.117^{1/3} - 1
+$$
+
+So the 3-year spot rate is 3.76%.
+
+**Step 2: fair price of the bond.** The coupon is 4% of £5,000, which is £200 a year. I discount each payment at its own spot rate:
+
+$$
+PV = \frac{200}{1.03} + \frac{200}{(1.034)^2} + \frac{200 + 5000}{(1+S_3)^3}
+$$
+
+Since $(1+S_3)^3 = 1.117$, this is
+
+$$
+PV = 194.17 + 187.06 + 4655.33 = 5036.56
+$$
+
+**Step 3: compare with the offered price.** The fair price is £5,036.56, but the bank asks only £5,020, which is £16.56 less. The bond is cheap, so it is a good price.
+
+**Step 4: yield.** The yield $r$ solves
+
+$$
+5020 = \frac{200}{1+r} + \frac{200}{(1+r)^2} + \frac{5200}{(1+r)^3}
+$$
+
+This is a cubic, so I solve it numerically with Goal Seek in Excel, which gives a yield of 3.86%. This is higher than the 3-year spot rate of 3.76%, which agrees with the bond being cheap: a lower price means a higher return.
+
+**Step 5: forward rates.** With no arbitrage, the growth over two years must be the same whichever way I invest, so for the second year
+
+$$
+1 + f_{1,2} = \frac{(1.034)^2}{1.03} = 1.0380
+$$
+
+so $f_{1,2} = 3.80$%. For the third year,
+
+$$
+1 + f_{2,3} = \frac{(1+S_3)^3}{(1+S_2)^2} = \frac{1.117}{(1.034)^2} = 1.0447
+$$
+
+so $f_{2,3} = 4.47$%. As a check, $1.03 \times 1.0380 \times 1.0447 = 1.117$, which matches the 3-year growth factor from Step 1.
+
+**Step 6: a forward rate agreement.** If I agree today to deposit £10,000 for one year starting in 1 year, at $f_{1,2}$, I will have
+
+$$
+10000 \times 1.0380 = £10{,}380.16
+$$
+
+at the end of year 2, and this amount is locked in today even if rates change.
+
+**Conclusion:** The bond is priced £16.56 below its fair value, so it is a good buy, with a yield of 3.86% against a 3-year spot rate of 3.76%. The spot rates are rising (3.0%, 3.4%, 3.76%), and this means the forward rates are rising too, from 3.80% to 4.47%.
+
 ## Solved exercises
 
 ### Exercise 4.x
