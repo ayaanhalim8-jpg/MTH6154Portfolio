@@ -88,7 +88,11 @@ $$
 V_A(r_0) = V_L(r_0)
 $$
 
-This only works at the current interest rate and fails once rates change. For example, I expect £1000 at the end of this year and £1000 at the end of next year, and I must pay £2215 in 3 years, at 7% compounded yearly. The present value of assets is £1808.02 and of liabilities is £1808.10, so they match. But at 8% the assets are worth £1783.27 and the liabilities £1758.34, so I am better off by about £24.93. The reason is that liabilities further in the future are more sensitive to a change in rates, so the match breaks.
+This only works at the current interest rate and fails once rates change. 
+
+For example, I expect £1000 at the end of this year and £1000 at the end of next year, and I must pay £2215 in 3 years, at 7% compounded yearly. 
+The present value of assets is £1808.02 and of liabilities is £1808.10, so they match. 
+But at 8% the assets are worth £1783.27 and the liabilities £1758.34, so I am better off by about £24.93. The reason is that liabilities further in the future are more sensitive to a change in rates, so the match breaks.
 
 ### Redington immunisation
 
