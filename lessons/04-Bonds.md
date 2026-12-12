@@ -159,7 +159,117 @@ at the end of year 2, and this amount is locked in today even if rates change.
 
 ## Solved exercises
 
-### Exercise 4.x
+### Exercise 2: arbitrage on a mispriced bond
+
+**Question:** A 3-year bond has face value £200,000, semi-annual coupons at 6% per annum, and is redeemable at par. Its cash flow stream at times 0.5, 1.0, 1.5, 2.0, 2.5 and 3.0 years is
+
+$$
+(£6000,\ £6000,\ £6000,\ £6000,\ £6000,\ £206{,}000)
+$$
+
+The semi-annually compounded interest rate is $r$. Show that, by no arbitrage, the price of the bond must be the present value of these cash flows. Suppose a market participant quotes a price $P_0$ lower than this present value, and show how to make a risk-free profit.
+
+**Solution:** The fair price is
+
+$$
+PV = \sum_{i=1}^{6} \frac{6000}{(1+r/2)^i} + \frac{200000}{(1+r/2)^6}
+$$
+
+Suppose $P_0 < PV$, so the bond is undervalued. I buy it, as follows.
+
+*Step 1: time 0.* I borrow $P_0$ from a bank and use it to buy the bond. My position costs nothing today.
+
+*Step 2: times 0.5 to 2.5.* Each time I receive a coupon of £6,000 and put it into a bank account, where it earns interest at rate $r/2$ per half-year.
+
+*Step 3: time 3.0.* I receive the last coupon and the face value, and I repay the loan with interest, which has grown to $P_0(1+r/2)^6$. My deposits have grown to
+
+$$
+6000(1+r/2)^5 + 6000(1+r/2)^4 + 6000(1+r/2)^3 + 6000(1+r/2)^2 + 6000(1+r/2) + 6000
+$$
+
+so my net position at maturity is
+
+$$
+6000(1+r/2)^5 + \dots + 6000(1+r/2) + 206000 - P_0(1+r/2)^6
+$$
+
+Taking out the factor $(1+r/2)^6$, this is
+
+$$
+(1+r/2)^6 \left( \sum_{i=1}^{6} \frac{6000}{(1+r/2)^i} + \frac{200000}{(1+r/2)^6} - P_0 \right) = (1+r/2)^6 (PV - P_0)
+$$
+
+This is positive, because $P_0 < PV$. I started with nothing, I cannot lose, and I end up with a profit, so this is an arbitrage.
+
+*Step 4: if the bond were overvalued ($P_0 > PV$).* I do the opposite: I sell the bond, put the money $P_0$ in a deposit, and use it to pay the coupons and the face value. I am left with $(1+r/2)^6 (P_0 - PV) > 0$.
+
+**Conclusion:** If the price is above or below $PV$ there is an arbitrage, so with no arbitrage the price must equal the present value of the cash flows.
+
+*Numerical check.* With $r = 5$% the half-yearly rate is 2.5%, and
+
+$$
+PV = 6000 \times 5.5081 + \frac{200000}{(1.025)^6} = £205{,}508.13
+$$
+
+If a participant quoted £203,000, then buying with a loan gives a profit worth £2,508.13 today, which is $2508.13 \times (1.025)^6 = £2{,}908.66$ at maturity.
+
+### Exercise 5: LIBOR rates, spot rates and forward rates
+
+**Question:** The 1, 2 and 3-year LIBOR rates are 3.5%, 4% and 4.7%. The forward rates $f_{3,5}$ and $f_{4,5}$ are 5% and 4.9%. Calculate (a) the spot rates $S_1$, $S_2$, $S_3$ and the forward rate $f_{3,4}$, (b) the spot rate $S_4$, and (c) the present value of two payments of £100 after 3 and 4 years.
+
+**(a) Spot rates and $f_{3,4}$**
+
+A LIBOR rate $r_T$ is a simple rate for $T$ years, so I convert it to an effective annual rate with $S_T = (1 + r_T T)^{1/T} - 1$.
+
+$$
+S_1 = 0.035
+$$
+
+$$
+S_2 = (1 + 2 \times 0.04)^{1/2} - 1 = 1.08^{1/2} - 1 = 0.0392
+$$
+
+$$
+S_3 = (1 + 3 \times 0.047)^{1/3} - 1 = 1.141^{1/3} - 1 = 0.0449
+$$
+
+So $S_1$ = 3.5%, $S_2$ = 3.92% and $S_3$ = 4.49%.
+
+For the forward rate, investing from year 3 to year 5 at $f_{3,5}$ gives the same as investing from year 3 to 4 at $f_{3,4}$ and then from year 4 to 5 at $f_{4,5}$:
+
+$$
+(1+f_{3,4})(1+f_{4,5}) = (1+f_{3,5})^2
+$$
+
+$$
+1 + f_{3,4} = \frac{(1.05)^2}{1.049} = 1.0510
+$$
+
+so $f_{3,4}$ = 5.1%.
+
+**(b) The spot rate $S_4$**
+
+The growth over 4 years can be made of 3 years at the spot rate and then one year at $f_{3,4}$:
+
+$$
+(1+S_4)^4 = (1+S_3)^3 (1+f_{3,4}) = 1.141 \times 1.051 = 1.1992
+$$
+
+$$
+S_4 = 1.1992^{1/4} - 1 = 0.0465
+$$
+
+So $S_4$ = 4.65%.
+
+**(c) Present value of £100 in 3 years and £100 in 4 years**
+
+I discount each payment at its own spot rate:
+
+$$
+PV = \frac{100}{(1+S_3)^3} + \frac{100}{(1+S_4)^4} = \frac{100}{1.141} + \frac{100}{1.1992} = 87.64 + 83.39 = 171.03
+$$
+
+**Answer:** The present value is about £171.03.
 
 ## Spreadsheet
 
