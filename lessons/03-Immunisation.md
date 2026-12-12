@@ -315,3 +315,9 @@ $$
 ## Spreadsheet
 
 [03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx)
+
+**What it does:** It measures the present value, duration, effective duration and convexity of a stream of cash flows. It then finds the two additional zero-coupon bonds that immunise a pair of liabilities by matching present value and duration, and tests the three Redington conditions. Finally it changes the interest rate to show that the immunised portfolio keeps a surplus.
+
+**Cells to change:** The yellow cells on each sheet. On Cash_Flows these are the interest rate, the compounding choice and the ten cash flows. On Immunisation they are the rate, the compounding choice, the two liabilities, the existing asset and the two bond maturities. On Rate_Shock they are the rate step and the maturity of the comparison bond.
+
+**What to look at:** The differences in the check sections are all 0, so my formulas agree with Excel. On the Immunisation sheet, the present values and durations match and the convexity of the assets is bigger than that of the liabilities. On the Rate_Shock chart, the immunised surplus stays at or above zero when rates move either way, while the portfolio matched only on present value loses money when rates fall.
