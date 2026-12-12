@@ -158,7 +158,67 @@ The mean is about the same in both cases (£7,031 against £7,019), but the spre
 
 ## Solved exercises
 
-### Exercise 5.x
+### Exercise 2 : expected rate against expected growth
+
+**Question.** A deposit earns a continuously compounded rate $R$ for one year, so it grows by a factor $\exp(R)$. The rate is random:
+
+| Rate $R$ | 0.03 | 0.035 |
+|---|---|---|
+| Probability | 0.3 | 0.7 |
+
+(a) Find $E(R)$. (b) Find $\exp(E(R))$. (c) Find $E(\exp(R))$. (d) Should $E(\exp(R))$ equal $\exp(E(R))$?
+
+**(a) The expected rate.** Multiply each rate by its probability and add:
+
+$$E(R) = 0.3(0.03) + 0.7(0.035) = 0.0335$$
+
+**(b) The growth factor from the average rate.** Put the expected rate into the exponential:
+
+$$\exp(E(R)) = e^{0.0335} = 1.034067$$
+
+**(c) The average growth factor.** First find the growth factor for each possible rate, then average them:
+
+$$e^{0.03} = 1.030455 \qquad e^{0.035} = 1.035620$$
+
+$$E(\exp(R)) = 0.3(1.030455) + 0.7(1.035620) = 1.034070$$
+
+**(d) Should they be equal?** No. The two numbers are very close (1.034067 against 1.034070), but they are not the same. The exponential function is curved, not a straight line, so "average first, then apply the function" gives a different answer from "apply the function, then average". For $\exp$, averaging after the function is the larger of the two. The gap is tiny here because the two rates are very close together. It would be bigger if the rates were more spread out. This is the same reason $E(T)$ in my notes' doubling-time example was not equal to $\ln 2 / \ln(1+E(R))$.
+
+### Exercise 6 : a 10-year deposit with log-normal rates
+
+**Question.** I deposit £100 for 10 years. The annual rates $R_1, \dots, R_{10}$ are independent, and each is a continuously compounded rate with $R_i \sim N(0.057, 0.0008)$ (the second number is the variance). So the money grows by a factor $e^{R_i}$ in year $i$.
+
+(b) Find the mean of the accumulated value after 10 years and say where independence is used. (c) Find the probability that the value ends above 110% of its mean. (d), (e) Repeat (b) and (c) when $1+R_i$ is log-normal with parameters 0.057 and 0.0008 instead.
+
+**(b) The mean.** The accumulated value is a product of the yearly growth factors, which turns into the exponential of a sum:
+
+$$A_{10} = 100\prod_{i=1}^{10} e^{R_i} = 100\, e^{W}, \qquad W = R_1 + \cdots + R_{10}$$
+
+The $R_i$ are independent normals, so $W$ is also normal. Its mean is the sum of the means and its variance is the sum of the variances:
+
+$$W \sim N(10 \times 0.057,\ 10 \times 0.0008) = N(0.57,\ 0.008)$$
+
+**This is where independence is used.** Variances only add when the variables are independent. So $A_{10} = 100 e^{W}$ is log-normal with parameters 0.57 and 0.008. Using $E(\text{log-normal}(\mu, \sigma^2)) = e^{\mu + \sigma^2/2}$:
+
+$$E(A_{10}) = 100\, e^{0.57 + 0.008/2} = 100\, e^{0.574} = £177.54$$
+
+**(c) The probability of ending above 110% of the mean.** I want $P(A_{10} > 1.1\, E(A_{10}))$.
+
+$$P\big(100 e^{W} > 1.1 \times 100 e^{0.574}\big) = P\big(W > 0.574 + \ln 1.1\big) = P(W > 0.66931)$$
+
+The standard deviation of $W$ is $\sqrt{0.008} = 0.08944$. Standardise to a standard normal $Z$:
+
+$$P\left(Z > \frac{0.66931 - 0.57}{0.08944}\right) = P(Z > 1.1103) = 1 - \Phi(1.1103) = 0.1334$$
+
+So there is about a 13.3% chance of finishing more than 10% above the expected value.
+
+**(d) and (e) Log-normal effective rates.** Now the yearly growth factors $1+R_i$ are independent log-normal with parameters 0.057 and 0.0008. The product of independent log-normals is log-normal with the parameters added, so
+
+$$\prod_{i=1}^{10}(1+R_i) \sim \text{log-normal}(0.57,\ 0.008)$$
+
+This is exactly the same distribution as in part (b). Independence is used again, to add the parameters. So $E(A_{10}) = £177.54$ and the probability in (e) is again about 13.3%.
+
+**Conclusion.** Modelling the continuously compounded rate as normal and modelling the effective growth factor as log-normal lead to the same distribution of the final amount.
 
 ## Spreadsheet
 
