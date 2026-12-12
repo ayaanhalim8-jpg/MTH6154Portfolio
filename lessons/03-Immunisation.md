@@ -18,7 +18,9 @@ $$
 V(r) = \sum_{i=1}^{m} C_i \, D(t_i; r)
 $$
 
-When interest rates go up, the discount factor goes down, so the present value goes down. For example, payments of £100, £200 and £300 at times 1, 2 and 3 with $r = 5$% have discount factors 0.9524, 0.9070 and 0.8638, so
+When interest rates go up, the discount factor goes down, so the present value goes down. 
+
+For example, payments of £100, £200 and £300 at times 1, 2 and 3 with $r = 5$% have discount factors 0.9524, 0.9070 and 0.8638, so
 
 $$
 V(0.05) = 95.24 + 181.40 + 259.14 = 535.78
