@@ -93,6 +93,7 @@ where $\Phi$ is the standard normal cumulative distribution function (read from 
 
   $u$ with $P(P S_n \le u) = q$, I solve $\Phi^{-1}(q) = \dfrac{\ln(u/P) - n\mu}{\sqrt{n}\,\sigma}$ for $u$.
 
+
   Using $q = 0.25$ and $q = 0.75$ gives the lower and upper quartile, and the middle 50% of outcomes lies between them.
 
 ## My example
