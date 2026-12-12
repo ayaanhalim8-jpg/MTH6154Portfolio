@@ -4,6 +4,8 @@
 
 ## Summary
 
+## Summary
+
 Companies often know they will receive or pay money in the future. These future payments are called assets (money in) and liabilities (money out). The problem is that interest rates can change between now and then, and because interest rates affect the value of money, the company could end up better or worse off. This is called interest rate risk.
 
 Immunisation means arranging assets and liabilities so that interest rate movements have little or no effect on the overall value. It is a form of hedging. For example, an airline that needs fuel in 6 months can lock in today's price with a futures contract, so it is protected against the price rising.
@@ -140,6 +142,12 @@ This is positive for any small change $\epsilon$ in either direction if $C_A > C
 3. $C_A > C_L$ (the assets are more convex than the liabilities)
 
 When all three hold, any small change in interest rates leaves me better off.
+
+## My Examples
+
+### Immunisation in practice (continuous compounding)
+
+An investor has a liability of £20,000 to be paid in 4 years and £18,000 in 6 years, with $r = 8$% continuously compounded. I want to immunise using a 2-year and a 7-year zero-coupon bond, with amounts $P$ and $Q$ invested.
 
 **Step 1: present values equal.** The liabilities are worth
 
