@@ -223,3 +223,9 @@ This is exactly the same distribution as in part (b). Independence is used again
 ## Spreadsheet
 
 [05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx)
+
+**What it does:** It simulates the value of an investment when the yearly interest rate is random. Each year's rate is a random number between a lowest and a highest rate, made with RAND(), and the Trials sheet runs 200 simulated investments. The Simulation sheet gives the average and spread of the final values, compares them with the formulas from the lesson, and shows a histogram.
+
+**Cells to change:** The yellow cells on the Simulation sheet: the amount invested, the number of years, and the lowest and highest possible yearly rate.
+
+**What to look at:** The simulated mean and standard deviation are close to the theory values, but not exactly equal because the simulation is random. Press F9 to run a new simulation and the results and histogram change a little, while the theory stays the same. If I make the gap between the lowest and highest rate bigger, the standard deviation and the histogram get wider.
