@@ -108,13 +108,16 @@ A bank sets the rate of my 4-year bond on the day I open it, and it then stays f
 |---|---|---|---|
 | Probability | 0.3 | 0.5 | 0.2 |
 
+
 **Step 1: find the growth factor $(1+R)^4$ for each rate.**
 
 $$1.02^4 = 1.082432 \qquad 1.04^4 = 1.169859 \qquad 1.07^4 = 1.310796$$
 
+
 **Step 2: find the mean of $(1+R)^4$.**
 
 $$E\big[(1+R)^4\big] = 0.3(1.082432) + 0.5(1.169859) + 0.2(1.310796) = 1.171818$$
+
 
 **Step 3: find the variance, using $\mathrm{Var} = E[X^2] - (E[X])^2$.** The squares are $(1+R)^8$, which are $1.02^8 = 1.171659$, $1.04^8 = 1.368569$ and $1.07^8 = 1.718186$.
 
@@ -123,6 +126,7 @@ $$E\big[(1+R)^8\big] = 0.3(1.171659) + 0.5(1.368569) + 0.2(1.718186) = 1.379420$
 $$\mathrm{Var}\big[(1+R)^4\big] = 1.379420 - (1.171818)^2 = 0.006262$$
 
 The standard deviation is $\sqrt{0.006262} = 0.0791$.
+
 
 **Step 4: multiply by $P = 6000$.**
 
