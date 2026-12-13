@@ -74,23 +74,23 @@ The discount factor $D(t)$ is the value today of £1 paid at time $t$. It depend
 
 - Annual compounding at rate:
 
-- $r$: $D(t) = \frac{1}{(1+r)^t}$
+ $r$: $D(t) = \frac{1}{(1+r)^t}$
 
 - Using the effective rate:
 
-- $D(t) = \frac{1}{(1+r_{eff})^t}$
+ $D(t) = \frac{1}{(1+r_{eff})^t}$
   
 - Compounded $n$ times a year:
 
-- $D(t) = \frac{1}{\left(1+\frac{r}{n}\right)^{nt}}$
+ $D(t) = \frac{1}{\left(1+\frac{r}{n}\right)^{nt}}$
   
 - Continuous compounding:
 
-- $D(t) = e^{-rt}$
+ $D(t) = e^{-rt}$
 
 - Variable rate with yield curve
 
-- $\bar{r}(t)$: $D(t) = e^{-\bar{r}(t)\,t}$
+ $\bar{r}(t)$: $D(t) = e^{-\bar{r}(t)\,t}$
 
 At 10%, £1 in two years is worth $D(2) = \frac{1}{1.1^2} = 0.82644$ today. With discount factors, the present value of a stream is
 
