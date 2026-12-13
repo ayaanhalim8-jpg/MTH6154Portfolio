@@ -125,8 +125,84 @@ $$\text{Call payoff} = (S(T) - 55)^+ \qquad \text{Put payoff} = (45 - S(T))^+$$
 
 ## Solved exercises
 
-### Exercise 6.x
+### Exercise 2 (Problem Set 6): payoffs of a call, a put and a forward
 
+**Question.** Plot the payoff in terms of the share price at expiry $S(T)$ for:
+(a) a European call with strike £40 to buy 3 shares,
+(b) a European put with strike £100 to sell 2 shares,
+(c) a forward contract to sell 2 shares at the forward price $F = 80$.
+
+**(a) The call on 3 shares.** One call pays $(S(T) - 40)^+$, so three calls pay three times as much:
+
+$$V(T) = 3\,(S(T) - 40)^+$$
+
+If $S(T)$ is below 40 the option is out of the money and pays 0. Above 40 it pays £3 for every £1 the price is above 40.
+
+| $S(T)$ | 0 | 40 | 60 | 80 |
+|---|---|---|---|---|
+| Payoff | 0 | 0 | 60 | 120 |
+
+The graph is flat at 0 until $S(T) = 40$, then rises in a straight line with slope 3.
+
+**(b) The put on 2 shares.** One put pays $(100 - S(T))^+$, so two puts pay
+
+$$V(T) = 2\,(100 - S(T))^+$$
+
+| $S(T)$ | 0 | 50 | 100 | 150 |
+|---|---|---|---|---|
+| Payoff | 200 | 100 | 0 | 0 |
+
+The graph starts at 200 when the share is worth nothing, falls in a straight line with slope −2 until $S(T) = 100$, and is flat at 0 after that. The most I can ever get is £200.
+
+**(c) The forward to sell 2 shares at 80.** I have agreed to sell at £80 per share, so for each share I get $80 - S(T)$:
+
+$$V(T) = 2\,(80 - S(T))$$
+
+| $S(T)$ | 0 | 80 | 100 | 150 |
+|---|---|---|---|---|
+| Payoff | 160 | 0 | −40 | −140 |
+
+The graph is a single straight line with slope −2 that crosses 0 at $S(T) = 80$. Unlike an option, there is no flat part, so the payoff can be negative: if the share price ends above 80, I am forced to sell at the lower price and I lose money.
+
+**What I learned.** Options (a) and (b) can never have a negative payoff, because I can choose not to use them. The forward can, because it is an obligation.
+
+### Exercise 6 (Problem Set 6): short positions and the "strap"
+
+**Question.** (a) Plot the payoff of (i) a long position in a put with strike 10 and (ii) a short position in 3 calls with strike 20. (b) Plot the total payoff of a portfolio of a long position in 5 puts with strike 50 and 10 calls with strike 50 (this is called a "strap").
+
+**(a)(i) Long put, $K = 10$.** The payoff is $(10 - S(T))^+$.
+
+| $S(T)$ | 0 | 5 | 10 | 15 | 20 |
+|---|---|---|---|---|---|
+| Payoff | 10 | 5 | 0 | 0 | 0 |
+
+It falls in a straight line from 10 at $S(T) = 0$ to 0 at $S(T) = 10$, then stays at 0.
+
+**(a)(ii) Short 3 calls, $K = 20$.** Being short means I sold the options, so my payoff is the negative of the buyer's payoff. The buyer of one call gets $(S(T) - 20)^+$, so
+
+$$V(T) = -3\,(S(T) - 20)^+$$
+
+| $S(T)$ | 0 | 20 | 30 | 40 |
+|---|---|---|---|---|
+| Payoff | 0 | 0 | −30 | −60 |
+
+The graph is flat at 0 until $S(T) = 20$, then falls in a straight line with slope −3. The most I can gain is 0 (I also got a fee for selling the options, which this payoff does not count), but my losses have no limit if the share price keeps rising.
+
+**(b) The strap.** I add up the two payoffs:
+
+$$V(T) = 5\,(50 - S(T))^+ + 10\,(S(T) - 50)^+$$
+
+When $S(T) < 50$ only the puts pay, and when $S(T) > 50$ only the calls pay. Putting values in:
+
+| $S(T)$ | 0 | 25 | 50 | 75 | 100 |
+|---|---|---|---|---|---|
+| Puts: $5(50 - S(T))^+$ | 250 | 125 | 0 | 0 | 0 |
+| Calls: $10(S(T) - 50)^+$ | 0 | 0 | 0 | 250 | 500 |
+| **Total** | 250 | 125 | 0 | 250 | 500 |
+
+The graph is a "V" shape with its lowest point of 0 at $S(T) = 50$. The left arm has slope −5 and the right arm has slope +10, so it is steeper on the upside.
+
+**What I learned.** The strap makes money if the share price moves a long way in either direction, but it pays more if the price goes up than if it goes down, because I hold twice as many calls as puts. The payoff of a short position is just the long payoff turned upside down.
 ## Spreadsheet
 
 [06-EquitiesDerivatives.xlsx](../spreadsheets/06-EquitiesDerivatives.xlsx)
