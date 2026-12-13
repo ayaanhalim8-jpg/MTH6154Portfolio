@@ -17,3 +17,8 @@ the module MTH6154 Financial Mathematics I.
 ## AI use
 
 I used AI to clarify certain concepts from the lecture notes where, my prompts would be used to explain topics in simple terms and use real world examples to explain it further. I also used AI to troubleshoot any Excel spreadsheet errors and suggest ways that the lesson summaries would be constructed. AI was not used to submit work automatically and all examples, exercises and spreadsheets were reviewed and completed by me. 
+
+
+## Development Note
+
+Much of the drafting and testing of the lesson notes and spreadsheets was carried out in a separate working repository before being transferred into this final coursework repository. This repository contains the final portfolio submission version. 
