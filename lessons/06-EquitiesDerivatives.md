@@ -125,7 +125,7 @@ $$\text{Call payoff} = (S(T) - 55)^+ \qquad \text{Put payoff} = (45 - S(T))^+$$
 
 ## Solved exercises
 
-### Exercise 2 (Problem Set 6): payoffs of a call, a put and a forward
+### Exercise 2 : payoffs of a call, a put and a forward
 
 **Question.** Plot the payoff in terms of the share price at expiry $S(T)$ for:
 (a) a European call with strike £40 to buy 3 shares,
@@ -166,7 +166,7 @@ The graph is a single straight line with slope −2 that crosses 0 at $S(T) = 80
 
 **What I learned.** Options (a) and (b) can never have a negative payoff, because I can choose not to use them. The forward can, because it is an obligation.
 
-### Exercise 6 (Problem Set 6): short positions and the "strap"
+### Exercise 6 : short positions and the "strap"
 
 **Question.** (a) Plot the payoff of (i) a long position in a put with strike 10 and (ii) a short position in 3 calls with strike 20. (b) Plot the total payoff of a portfolio of a long position in 5 puts with strike 50 and 10 calls with strike 50 (this is called a "strap").
 
