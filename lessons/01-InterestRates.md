@@ -205,6 +205,8 @@ So company C's effective rate is 24.2%.
 
 **What it does:** It shows how money grows under simple, annual compound and continuous interest, with a chart. It also compares the effective annual rate for different compounding frequencies and checks my formula against Excel's EFFECT function.
 
+
 **Cells to change:** The four yellow cells on the Model sheet: starting amount, nominal rate, number of years and inflation rate.
+
 
 **What to look at:** Simple interest grows in a straight line, while compound and continuous curve upwards. The effective rate rises with compounding frequency but levels off at the continuous rate. The real rate is lower than the nominal rate because of inflation.
