@@ -4,8 +4,6 @@
 
 ## Summary
 
-## Summary
-
 So far the lessons were about fixed-income securities, where the cash flows are known in advance. Equities and derivatives are different, because what they pay depends on what the market does. So I cannot just discount a known payment; I have to look at what happens to the price.
 
 ### 5.1 Shares
