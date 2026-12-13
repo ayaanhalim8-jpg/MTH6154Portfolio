@@ -4,7 +4,7 @@
 
 ## Summary
 
-Interest rates measure how quickly money grows or how much it costs to borrow money.
+Interest rates measures how quickly money grows or how much it costs to borrow money.
 
 If money is invested at an interest rate r for one year, an initial amount P grows to:
 
