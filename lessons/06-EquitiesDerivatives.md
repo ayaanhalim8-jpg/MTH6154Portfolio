@@ -66,6 +66,63 @@ The call payoff is flat at 0 until $S(T) = K$ and then rises in a straight line 
 
 ## My example
 
+I run a small coffee shop, and I also think about buying a share. I use a forward contract to fix my coffee costs, and options to see how a share bet could pay off.
+
+### Part 1: a forward contract to hedge (Section 5.2)
+
+I need **500 kg of coffee beans in 1 year**. Today beans cost **£8 per kg**, and interest is continuously compounded at **5%**.
+
+**Step 1: find the discount factor for 1 year.**
+
+$$D(1) = e^{-0.05} = 0.9512$$
+
+**Step 2: find the fair forward price per kg, using $F = S / D(T)$.**
+
+$$F = \frac{8}{0.9512} = £8.41 \text{ per kg}$$
+
+**Step 3: find the total cost I lock in for 500 kg.**
+
+$$500 \times 8e^{0.05} = £4{,}205.08$$
+
+**Step 4: compare with what the market price could be in a year.** The forward means I pay £4,205.08 whatever happens.
+
+| Market price in 1 year | Cost if I just buy (500 kg) | My result with the forward |
+|---|---|---|
+| £10 per kg | £5,000.00 | I save £794.92 |
+| £6 per kg | £3,000.00 | I pay £1,205.08 more than the market |
+
+If the price rises, I gain. If it falls, I lose out, because I am obliged to buy at the fixed price. But I knew my cost in advance, which is the point of hedging.
+
+### Part 2: options on a share (Section 5.3)
+
+A share costs **£50** today. I look at two European options that expire in 1 year, each on one share:
+- A **call** with strike $K = £55$, which costs **£2**.
+- A **put** with strike $K = £45$, which costs **£1.50**.
+
+**Step 1: write down the payoff rules.**
+
+$$\text{Call payoff} = (S(T) - 55)^+ \qquad \text{Put payoff} = (45 - S(T))^+$$
+
+**Step 2: work out the payoff and the profit for different share prices at expiry.** Profit is the payoff minus the price I paid.
+
+| Share price $S(T)$ | £35 | £45 | £50 | £55 | £60 | £70 |
+|---|---|---|---|---|---|---|
+| Call payoff | 0 | 0 | 0 | 0 | 5 | 15 |
+| **Call profit** (payoff − 2) | −2 | −2 | −2 | −2 | 3 | 13 |
+| Put payoff | 10 | 0 | 0 | 0 | 0 | 0 |
+| **Put profit** (payoff − 1.50) | 8.50 | −1.50 | −1.50 | −1.50 | −1.50 | −1.50 |
+| Buying the share (profit = $S(T) - 50$) | −15 | −5 | 0 | 5 | 10 | 20 |
+
+**Step 3: find the break-even share prices.**
+- For the call I need the payoff to cover the £2 I paid, so $S(T) = 55 + 2 = £57$.
+- For the put I need the payoff to cover £1.50, so $S(T) = 45 - 1.50 = £43.50$.
+
+### What I learned
+
+- The forward fixes my price, but it is an obligation. It can cost me if the market moves the other way.
+- The option costs me a fee, but I can walk away. The most I can lose on the call is the £2, whereas buying the share outright could lose £15 or more.
+- The call only gains when the price goes up, and the put only gains when the price goes down.
+
 ## Solved exercises
 
 ### Exercise 6.x
