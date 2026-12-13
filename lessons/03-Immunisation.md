@@ -8,6 +8,7 @@
 Companies often know they will receive or pay money in the future. These future payments are called assets (money in) and liabilities (money out). The problem is that interest rates can change between now and then, and because interest rates affect the value of money, the company could end up better or worse off. This is called interest rate risk.
 
 Immunisation means arranging assets and liabilities so that interest rate movements have little or no effect on the overall value. It is a form of hedging. For example, an airline that needs fuel in 6 months can lock in today's price with a futures contract, so it is protected against the price rising.
+<img width="922" height="464" alt="image" src="https://github.com/user-attachments/assets/49ddfeb9-175d-44df-8148-88a6349eb1d1" />
 
 ### Measuring the effect of interest rates
 
@@ -304,7 +305,9 @@ P = \frac{x}{\beta^4} \approx 29{,}431, \qquad Q = \frac{y}{\beta^7} \approx 8{,
 $$
 
 
-*Step 5: check the convexity.* For yearly compounding, $V''(r) = \sum \frac{t_i (t_i+1) C_i}{(1+r)^{t_i+2}}$, so
+*Step 5: check the convexity.* For yearly compounding,
+
+$V''(r) = \sum \frac{t_i (t_i+1) C_i}{(1+r)^{t_i+2}}$, so
 
 
 $$
