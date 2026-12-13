@@ -232,9 +232,11 @@ $$
 
 *Step 4: match present values.*
 
+
 $$
 Q = PV_L - P\beta^{25} = 23.93 - 12.37 = 11.56 \text{ million}
 $$
+
 
 **Answer (a):** $P \approx$ £71.2 million of 25-year bonds and $Q \approx$ £11.6 million in the bank.
 
@@ -296,15 +298,19 @@ $$
 
 *Step 4: solve the two equations.* Substituting $x = P\beta^4$ and $y = Q\beta^7$ gives $x + y = 24{,}488$ and $4x + 7y = 111{,}108$. This gives $x = 20{,}102$ and $y = 4{,}386$, so
 
+
 $$
 P = \frac{x}{\beta^4} \approx 29{,}431, \qquad Q = \frac{y}{\beta^7} \approx 8{,}547
 $$
 
+
 *Step 5: check the convexity.* For yearly compounding, $V''(r) = \sum \frac{t_i (t_i+1) C_i}{(1+r)^{t_i+2}}$, so
+
 
 $$
 C_A = \frac{4 \times 5 \times P\beta^{6} + 7 \times 8 \times Q\beta^{9}}{PV_L} = \frac{332{,}259}{24{,}488} = 21.9
 $$
+
 
 $$
 C_L = \frac{3.5 \times 4.5 \times 20000\beta^{5.5} + 6 \times 7 \times 18000\beta^{8}}{PV_L} = \frac{539{,}168}{24{,}488} = 22.0
