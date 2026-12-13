@@ -77,6 +77,7 @@ Bank X: $(1.004)^{12} - 1 = 0.04907$, so 4.907%.
 
 Bank Y: $1.049 - 1 = 0.049$, so 4.9%.
 
+
 **Conclusion:** Bank X is slightly better. Its nominal rate is lower, but monthly compounding makes its effective rate higher (4.907% vs 4.9%), which gives about 80p more over 4 years.
 
 
