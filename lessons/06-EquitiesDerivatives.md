@@ -206,3 +206,9 @@ The graph is a "V" shape with its lowest point of 0 at $S(T) = 50$. The left arm
 ## Spreadsheet
 
 [06-EquitiesDerivatives.xlsx](../spreadsheets/06-EquitiesDerivatives.xlsx)
+
+**What it does:** It draws the payoff and the profit of a call option, a put option and a forward contract, and of two simple strategies, a straddle and a bull call spread, for different share prices at expiry. Profit is the payoff minus the premium I paid. It also works out the break-even share prices.
+
+**Cells to change:** The yellow cells at the top of the Payoffs sheet: the strike, the call and put premiums, the forward price, the two strikes and premiums of the spread, and the lowest share price and step for the charts.
+
+**What to look at:** The profit line is the payoff line moved down by the premium, and it crosses zero at the break-even price. A call or put can never lose more than the premium, but the forward has no premium and its payoff can be negative. The straddle makes a profit when the share price moves a long way either way, and the spread has a limited profit and a limited loss.
