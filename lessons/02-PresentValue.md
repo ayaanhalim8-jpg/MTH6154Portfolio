@@ -204,8 +204,11 @@ $$
 **Checks.**
 
 - The withdrawals have a present value of about £37,593.87. My deposits give $703.19 \times 53.4619 = 37{,}593.9$, which matches.
+  
 - I pay in $703.19 \times 60 = £42{,}191.40$ and take out $500 \times 120 = £60{,}000$, so the interest earns me about £17,808.
+  
 - At the start of my break I need a pot of $500 \times \frac{1-\beta^{120}}{1-\beta} = £47{,}768.30$ to fund all 120 withdrawals.
+  
 - The monthly rate of 0.4% is the rate at which the present value of my deposits minus the present value of my withdrawals is zero, so it is the IRR of the whole stream of deposits and withdrawals.
 
 ## Solved exercises
