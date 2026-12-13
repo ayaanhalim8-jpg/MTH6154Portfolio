@@ -113,6 +113,7 @@ $$
 700e^{0.03 \times 3} = £765.92
 $$
 
+
 **(b) Effective rates**
 
 The effective rate is the growth over *one year*, so t = 1 and the exponent is n:
@@ -128,6 +129,7 @@ $$
 
 More frequent compounding gives a higher effective rate.
 
+
 **(c) Inflation-adjusted rates**
 
 $$
@@ -138,6 +140,7 @@ $$
 - Monthly: $\frac{0.03042 - 0.02}{1.02} = 1.021\%$
 - Semi-annually: $\frac{0.030225 - 0.02}{1.02} = 1.002\%$
 - Continuously: $\frac{0.03045 - 0.02}{1.02} = 1.025\%$
+
 
 **(d) Time to reach £1,000**
 
